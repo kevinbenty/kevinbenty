@@ -10,7 +10,7 @@ MSc student in **Complex Adaptive Systems** at Chalmers University of Technology
 
 ## 🚀 Projects
 
-**[SafeJunction](https://github.com/kevinbenty/safejunction):** edge-AI box that detects traffic near-misses at junctions on a Raspberry Pi 5 + Hailo-8L and sends only 24-byte anonymous events, no video. A city dashboard ranks junctions by risk and tests whether a fix worked. WFEO Hackathon 2027 entry.
+**[SafeJunction](https://github.com/kevinbenty/safejunction):** edge-AI box that detects traffic near-misses at junctions on a Raspberry Pi 5 + Hailo-8L and sends only 24-byte anonymous events, no video. A city dashboard ranks junctions by risk and tests whether a fix worked. WFEO Hackathon 2027 entry. [Live demo](https://kevinbenty.github.io/safejunction/)
 
 **[Autonomous drone for wild boar detection](https://github.com/kevinbenty/autonomous-drone-wild-boar-detection):** Raspberry Pi drone that detects wild boar with a vision model and triggers an ultrasonic deterrent.
 
